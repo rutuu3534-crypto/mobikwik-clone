@@ -1,0 +1,10 @@
+/* responsive.css */
+body {
+  background: #fff7ef;
+}
+
+@media (min-width: 768px) {
+  body {
+    background: #f2f2f2;
+  }
+}

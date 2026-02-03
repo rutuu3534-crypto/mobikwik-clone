@@ -1,0 +1,143 @@
+/* ======================================================
+   🎨 ORANGE THEME (PURE – NO BLUE ANYWHERE)
+   ====================================================== */
+   
+:root {
+  --primary: #FB923C;        /* main orange */
+  --primary-dark: #F97316;   /* dark orange */
+  --primary-soft: #FFEDD5;   /* light orange bg */
+
+  --bg: #FFF7ED;             /* app background */
+  --card: #FFFFFF;
+
+  --text-main: #1C1917;      /* dark text */
+  --text-light: #78716C;     /* light text */
+
+  --border: #FED7AA;         /* soft border */
+  --success: #16A34A;
+}
+
+
+/* ======================================================
+   🌍 GLOBAL
+   ====================================================== */
+html, body, #root {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* ======================================================
+   💳 WALLET CARD
+   ====================================================== */
+.wallet {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 25px rgba(251,146,60,0.15);
+}
+
+.upi {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.balance-label {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.balance-amount {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+
+/* ======================================================
+   🔘 BUTTONS
+   ====================================================== */
+.add-money-btn {
+  margin-top: 12px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(251,146,60,0.4);
+  transition: all 0.2s ease;
+}
+
+.add-money-btn:hover {
+  transform: translateY(-1px);
+}
+
+
+/* ======================================================
+   🧭 HEADER (TOP BAR)
+   ====================================================== */
+.header {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  color: #fff;
+}
+
+
+/* ======================================================
+   📱 QUICK ACTION CARDS
+   ====================================================== */
+.action {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(251,146,60,0.12);
+}
+
+
+/* ======================================================
+   📦 SERVICE GRID ITEMS
+   ====================================================== */
+.services div {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+
+/* ======================================================
+   🧭 BOTTOM NAV
+   ====================================================== */
+.bottom-nav {
+  background: #fff;
+  border-top: 1px solid var(--border);
+}
+
+.bottom-nav a {
+  color: var(--text-light);
+}
+
+.bottom-nav a.active {
+  color: var(--primary-dark);
+}
+
+
+/* ======================================================
+   🔥 OFFER CARD
+   ====================================================== */
+.offer-box {
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}

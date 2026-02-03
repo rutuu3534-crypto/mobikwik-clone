@@ -1,0 +1,73 @@
+.txn-page {
+  padding: 16px;
+  padding-bottom: 120px;
+}
+
+.txn-page h2 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* 🔍 top tools */
+.txn-tools {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.txn-tools input,
+.txn-tools button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.txn-tools input {
+  flex: 1;
+}
+
+.txn-tools button {
+  background: orange;
+  color: white;
+  border: none;
+}
+
+/* list */
+.txn-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.txn-card {
+  background: white;
+  padding: 14px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.txn-title {
+  font-weight: 600;
+}
+
+.txn-date {
+  font-size: 12px;
+  color: gray;
+}
+
+.txn-amount {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.credit {
+  color: green;
+}
+
+.debit {
+  color: red;
+}

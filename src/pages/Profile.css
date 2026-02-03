@@ -1,0 +1,83 @@
+.profile-page {
+  padding: 15px;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  font-size: 14px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.option {
+  background: #fff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:active {
+  transform: scale(0.97);
+}
+
+.option.logout {
+  color: #e74c3c;
+  font-weight: bold;
+}
+/* base */
+.profile-page {
+  padding: 16px;
+  background: #f5f6fa;
+  min-height: 100vh;
+  max-width: 480px;     /* mobile app look */
+  margin: auto;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* option card */
+.option {
+  background: #fff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+}
+
+/* logout */
+.option.logout {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* 💻 desktop support */
+@media (min-width: 768px) {
+  .profile-page {
+    max-width: 720px;
+    padding: 24px;
+  }
+
+  .option {
+    font-size: 16px;
+    padding: 16px 20px;
+  }
+}
+.profile-page {
+  background: #f5f6fa;
+  min-height: 100vh;
+}

@@ -1,0 +1,47 @@
+.send-page {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.send-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.send-btn-main {
+  width: 100%;
+  padding: 12px;
+  background: #ff8c00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.send-options {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.send-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.send-grid div {
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
